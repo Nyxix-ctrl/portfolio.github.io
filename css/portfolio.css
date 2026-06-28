@@ -1,0 +1,494 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Inter', sans-serif;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    background-color: red;
+    width: 100%;
+    height: 85px;
+    padding: 10px 30px;
+    align-items: center;
+
+}
+
+.nom img {
+  height: 50px; /* taille du logo */
+}
+
+.nom{
+    width: 50%;
+    height: 100%;
+    text-align: center;
+    margin-top: 16px;
+}
+
+p{
+    color: white;
+    font-size: 1.5rem;
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 32px;
+  color: white;
+  cursor: pointer;
+}
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+
+  background-color: rgba(30, 30, 30, 0.95);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  transform: translateY(-100%);
+  transition: transform 0.3s ease;
+  z-index: 1000;
+}
+
+.nav a {
+  color: white;
+  font-size: 24px;
+  margin: 15px 0;
+  text-decoration: none;
+}
+
+.nav.active {
+  transform: translateY(0);
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #1e1e1e;
+  position: relative;
+  z-index: 1100; /* au-dessus du menu */
+}
+
+
+.burger {
+  width: 30px;
+  cursor: pointer;
+  margin-left: 1450px;
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1200;
+}
+
+.burger span {
+  display: block;
+  height: 3px;
+  background: grey;
+  margin: 6px 0;
+  transition: 0.3s;
+}
+
+/* ÉTAT OUVERT */
+.burger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(6px, 6px);
+}
+
+.burger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
+.slider{
+    width: 100%;
+    min-height: 80vh;
+    aspect-ratio: 16/9;
+    background: black;
+    position: relative;
+}
+
+.slider-background{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(50%);
+}
+
+.slider-content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+h1{
+    color: white;
+    font-size: 5rem;
+}
+
+.slider-content p{
+    color: white;
+    font-size: 2rem;
+}
+
+.section{
+    padding: 100px 0;
+}
+
+.boxed{
+    max-width: 1280px;
+    margin-inline: auto;
+}
+
+div p{
+    color: black;
+}
+
+.flex{
+    display: flex;
+}
+
+.dark{
+    background: #000;
+    color: #fff;
+}
+
+h2{
+    font-size: 3rem;
+}
+
+.w40{
+    width: 40%;
+}
+
+.w60{
+    width: 60%;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.w25{
+    width: 25%;
+    margin-top: 50px;
+}
+
+.w32{
+    width: 32%;
+}
+
+
+
+.gap20{
+    gap: 20px;
+}
+
+.compétence{
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.compétence img{
+    width: 100px;
+}
+
+.compétence h3{
+    margin-top: 10px;
+    color: #000;
+}
+
+/* ===== AJOUTS PORTFOLIO STAGE SIO ===== */
+
+.section-title {
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    opacity: 0.75;
+}
+
+.text-black {
+    color: #222 !important;
+}
+
+/* --- TIMELINE --- */
+.timeline {
+    margin-top: 40px;
+    border-left: 3px solid #e00;
+    padding-left: 30px;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: '';
+    width: 14px;
+    height: 14px;
+    background: #e00;
+    border-radius: 50%;
+    position: absolute;
+    left: -39px;
+    top: 5px;
+}
+
+.timeline-date {
+    min-width: 110px;
+    font-weight: 700;
+    color: #e00;
+    font-size: 0.95rem;
+    padding-top: 3px;
+}
+
+.timeline-content h3 {
+    color: #fff;
+    font-size: 1.2rem;
+    margin-bottom: 6px;
+}
+
+.timeline-content p {
+    color: #ccc;
+    font-size: 0.97rem;
+    line-height: 1.6;
+}
+
+/* --- TABLEAU DE SYNTHÈSE --- */
+.synthese-table {
+    margin-top: 40px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+.synthese-header {
+    display: grid;
+    grid-template-columns: 220px 1fr 220px;
+    background: #e00;
+    padding: 14px 20px;
+    font-weight: 700;
+    color: #fff;
+    gap: 20px;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.synthese-row {
+    display: grid;
+    grid-template-columns: 220px 1fr 220px;
+    padding: 16px 20px;
+    gap: 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    align-items: start;
+    transition: background 0.2s;
+}
+
+.synthese-row:hover {
+    background: rgba(255,255,255,0.05);
+}
+
+.synthese-cell {
+    color: #ccc;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.tag {
+    background: rgba(220,0,0,0.2);
+    color: #ff6666;
+    border: 1px solid rgba(220,0,0,0.4);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* --- PROJETS --- */
+.projects-grid {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.project-card {
+    width: 45%;
+    background: #f9f9f9;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    text-align: left;
+    transition: transform 0.2s;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 20px;
+}
+
+.project-info h3 {
+    font-size: 1.3rem;
+    color: #111;
+    margin-bottom: 12px;
+}
+
+.project-meta {
+    color: #444 !important;
+    font-size: 0.92rem;
+    margin-bottom: 6px;
+    line-height: 1.5;
+}
+
+/* --- VEILLE --- */
+.veille-grid {
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.veille-card {
+    flex: 1;
+    min-width: 250px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    padding: 28px 24px;
+    transition: background 0.2s;
+}
+
+.veille-card:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+.veille-icon {
+    font-size: 2.2rem;
+    margin-bottom: 14px;
+}
+
+.veille-card h3 {
+    color: #fff;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.veille-card p {
+    color: #bbb;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.sources {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.source-tag {
+    background: rgba(220,0,0,0.15);
+    color: #ff8888;
+    border: 1px solid rgba(220,0,0,0.3);
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.78rem;
+}
+
+
+.contact-list {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-list li {
+    color: #ccc;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.footer-copy {
+    text-align: center;
+    color: #555;
+    font-size: 0.85rem;
+    margin-top: 40px;
+    border-top: 1px solid #222;
+    padding-top: 20px;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .synthese-header,
+    .synthese-row {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+
+    .timeline-item {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .burger {
+        margin-left: auto;
+    }
+}
+
+/* Carte projet sans image */
+.project-card--no-img {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    border: 2px dashed rgba(220,0,0,0.3);
+}
+
+.project-card--no-img .project-info h3 {
+    color: #fff;
+}
+
+.project-card--no-img .project-meta {
+    color: #bbb !important;
+}
