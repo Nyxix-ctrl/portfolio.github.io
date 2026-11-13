@@ -9,17 +9,22 @@
 <body>
 
 <header>
+
+    <section class="nom">
+        <img src="" alt="">
+    </section>
+
     <div class="burger" id="burger">
         <span></span>
         <span></span>
         <span></span>
     </div>
+
     <nav class="nav" id="nav">
         <a href="#" class="nav-link">Accueil</a>
         <a href="#A-propos-de-moi" class="nav-link">À propos de moi</a>
         <a href="#Parcours" class="nav-link">Parcours</a>
         <a href="#Skill" class="nav-link">Compétences</a>
-        <a href="#Tableau-Synthese" class="nav-link">Tableau de synthèse</a>
         <a href="#Mes-Projets" class="nav-link">Projets</a>
         <a href="#Veille" class="nav-link">Veille techno</a>
         <a href="#Contact" class="nav-link">Contact</a>
@@ -43,7 +48,7 @@
                     <h2>À propos de moi</h2>
                 </div>
                 <div class="w60">
-                    <p class="text-black">Je suis étudiant à IPSSI en première année de BTS SIO, option SLAM.
+                    <p class="text-black">Je suis étudiant à IPSSI en deuxieme année de BTS SIO, option SLAM.
                     Passionné par le développement, je souhaite devenir développeur de jeux vidéo.
                     Je prévois de poursuivre en licence en 3ème année pour approfondir mes compétences dans ce domaine.</p>
                 </div>
@@ -56,6 +61,16 @@
             <h2 class="text-center section-title">Parcours scolaire & Expériences</h2>
             <div class="timeline">
 
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">2023 – 2026</div>
+                    <div class="timeline-content">
+                        <h3>Baccalauréat</h3>
+                        <p>Lycée évariste galois - Obtention du baccalauréat</p>
+                    </div>
+                </div>
+
+               
                 <div class="timeline-item">
                     <div class="timeline-date">2026 – EN COURS</div>
                     <div class="timeline-content">
@@ -64,19 +79,12 @@
                     </div>
                 </div>
 
-                <div class="timeline-item">
-                    <div class="timeline-date">2023 – 2026</div>
-                    <div class="timeline-content">
-                        <h3>Baccalauréat</h3>
-                        <p>Lycée évariste galois - Obtention du baccalauréat, spécialité numérique et sciences informatiques.</p>
-                    </div>
-                </div>
-
+               
                 <div class="timeline-item">
                     <div class="timeline-date">27/04/2026 - 26/06/2026</div>
                     <div class="timeline-content">
                         <h3>Stage de première année — BTS SIO</h3>
-                        <p>Stage en entreprise, chez A2M technologie, permettant une immersion dans le milieu professionnel de l'informatique. </p>
+                        <p>Stage en entreprise, chez A2M technologie, permettant une immersion dans le milieu professionnel de l'informatique.</p>
                     </div>
                 </div>
 
@@ -84,6 +92,7 @@
         </div>
     </div>
 
+   
     <div class="section">
         <div class="boxed text-center">
             <h2 class="section-title">Compétences techniques</h2>
@@ -118,52 +127,6 @@
         </div>
     </div>
 
-
-    <div class="section dark" id="Tableau-Synthese">
-        <div class="boxed">
-            <h2 class="text-center section-title">Tableau de synthèse — Compétences SLAM</h2>
-            <p class="text-center subtitle">3 compétences majeures acquises en formation et en stage</p>
-            <div class="synthese-table">
-                <div class="synthese-header">
-                    <span>Compétence</span>
-                    <span>Description</span>
-                    <span>Contexte d'acquisition</span>
-                </div>
-
-                <div class="synthese-row">
-                    <div class="synthese-cell tag-cell"><span class="tag">Développement web</span></div>
-                    <div class="synthese-cell">Conception et réalisation d'interfaces web en HTML, CSS et JavaScript. Création de pages responsives et accessibles.</div>
-                    <div class="synthese-cell">Cours IPSSI — Projets de Formation</div>
-                </div>
-
-                <div class="synthese-row">
-                    <div class="synthese-cell tag-cell"><span class="tag">Conception d'interfaces</span></div>
-                    <div class="synthese-cell">Création d'interfaces ergonomiques adaptées aux besoins des utilisateurs, avec une attention portée à l'expérience utilisateur (UX).</div>
-                    <div class="synthese-cell">Cours IPSSI — Projet création d'entreprise</div>
-                </div>
-
-                <div class="synthese-row">
-                    <div class="synthese-cell tag-cell"><span class="tag">Programmation Python</span></div>
-                    <div class="synthese-cell">Utilisation de Python pour automatiser des tâches, manipuler des données et réaliser des algorithmes de base.</div>
-                    <div class="synthese-cell">Formation IPSSI — stage de premièere année BTS SIO SLAM</div>
-                </div>
-
-                <div class="synthese-row">
-                    <div class="synthese-cell tag-cell"><span class="tag">Documentation technique</span></div>
-                    <div class="synthese-cell">Rédaction de commentaires de code et de guides techniques pour assurer la maintenabilité des projets.</div>
-                    <div class="synthese-cell">Cours IPSSI — Projets de formation</div>
-                </div>
-
-                <div class="synthese-row">
-                    <div class="synthese-cell tag-cell"><span class="tag">Collaboration projet</span></div>
-                    <div class="synthese-cell">Travail en équipe dans le respect des méthodologies de développement, partage des tâches et communication avec les parties prenantes.</div>
-                    <div class="synthese-cell">Projets collectifs en formation</div>
-                </div>
-
-            </div>
-        </div>
-    </div>
-
     <div class="section" id="Mes-Projets">
         <div class="boxed text-center">
             <h2 class="section-title">Mes Projets</h2>
@@ -171,22 +134,12 @@
             <div class="flex gap20 projects-grid">
 
                 <div class="project-card">
-                    <img src="image/creation d'entreprise.jpg" alt="Projet Création d'entreprise">
+                    <a href=""><img src="image/creation d'entreprise.jpg" alt="Projet Création d'entreprise"></a>
                     <div class="project-info">
                         <h3>Création d'entreprise</h3>
                         <p class="project-meta"><strong>Objectif :</strong> Concevoir une présentation web complète simulant la création d'une entreprise fictive.</p>
                         <p class="project-meta"><strong>Technologies :</strong> HTML, CSS et JavaScript</p>
                         <p class="project-meta"><strong>Résultat :</strong> Site vitrine fonctionnel présentant l'entreprise, ses services et ses coordonnées.</p>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <img src="image/developpeur-full-stack.jpg" alt="Projet Portfolio">
-                    <div class="project-info">
-                        <h3>Portfolio personnel</h3>
-                        <p class="project-meta"><strong>Objectif :</strong> Concevoir et développer un portfolio numérique pour valoriser son parcours et ses compétences.</p>
-                        <p class="project-meta"><strong>Technologies :</strong> HTML, CSS et JavaScript</p>
-                        <p class="project-meta"><strong>Résultat :</strong> Portfolio responsive avec navigation fluide, sections structurées et design personnalisé.</p>
                     </div>
                 </div>
 
@@ -232,32 +185,8 @@
 
                 <div class="veille-card">
                     <div class="veille-icon"></div>
-                    <h3>Intelligence Artificielle générative</h3>
-                    <p>Suivi des avancées des LLM (ChatGPT, Gemini, Claude) et de leur intégration dans le développement logiciel : génération de code, assistance à la programmation, automatisation.</p>
-                    <div class="sources">
-                        <span class="source-tag">Le Monde Informatique</span>
-                        <span class="source-tag">Hacker News</span>
-                    </div>
-                </div>
-
-                <div class="veille-card">
-                    <div class="veille-icon"></div>
-                    <h3>Développement de jeux vidéo</h3>
-                    <p>Veille sur les moteurs de jeu (Unity, Unreal Engine 5), les nouvelles techniques de rendu graphique, et les tendances du marché du jeu vidéo indépendant.</p>
-                    <div class="sources">
-                        <span class="source-tag">GDC Talks (YouTube)</span>
-                        <span class="source-tag">Gamasutra</span>
-                    </div>
-                </div>
-
-                <div class="veille-card">
-                    <div class="veille-icon"></div>
-                    <h3>Développement web moderne</h3>
-                    <p>Suivi des évolutions du web : nouvelles versions de CSS, frameworks JavaScript (React, Vue), et bonnes pratiques d'accessibilité et de performance.</p>
-                    <div class="sources">
-                        <span class="source-tag">MDN Web Docs</span>
-                        <span class="source-tag">CSS-Tricks</span>
-                    </div>
+                    <h3>l'ia dans les jeux vidéo</h3>
+                    <p>Amelioration graphique par DLSS 5, l'ia generative utilisé pour du placeholder.</p>
                 </div>
 
             </div>
@@ -275,9 +204,8 @@
                 </div>
                 <div class="w60">
                     <ul class="contact-list">
-                        <li> Téléphone : 06 44 78 53 47</li>
                         <li> Email : jokouyaockana@gmail.com</li>
-                        <li> École : IPSSI Paris — BTS SIO SLAM</li>
+                        <li><a href="https://github.com/Nyxix-ctrl">GitHub</a></li>
                     </ul>
                 </div>
             </div>
